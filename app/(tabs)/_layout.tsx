@@ -15,14 +15,18 @@ export default function TabLayout() {
         tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
         headerShown: false,
         tabBarButton: HapticTab,
-      }}>
+      }}
+    >
+      {/* Make NOTES the main tab */}
       <Tabs.Screen
-        name="index"
+        name="notes"
         options={{
-          title: 'Home',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+          title: 'Notes',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="note.text" color={color} />,
         }}
       />
+
+      {/* Optional: keep Explore tab (or remove if not needed) */}
       <Tabs.Screen
         name="explore"
         options={{
